@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "linksushi": {
+      "type": "http",
+      "url": "https://linksushi.com/api/mcp"
+    }
+  }
+}

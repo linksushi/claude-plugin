@@ -1,0 +1,14 @@
+{
+  "name": "linksushi",
+  "version": "1.0.0",
+  "description": "Run your free LinkSushi link in bio page from Claude: add, edit, reorder, hide and delete links, read views, clicks and traffic sources, review your page and write a bio that gets clicks.",
+  "author": {
+    "name": "LinkSushi",
+    "email": "hi@linksushi.com",
+    "url": "https://linksushi.com"
+  },
+  "homepage": "https://linksushi.com/mcp/",
+  "repository": "https://github.com/linksushi/claude-plugin",
+  "license": "MIT",
+  "keywords": ["link-in-bio", "linksushi", "creators", "instagram", "tiktok", "analytics", "mcp"]
+}
