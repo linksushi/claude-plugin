@@ -1,5 +1,6 @@
 {
   "name": "linksushi",
+  "displayName": "LinkSushi",
   "version": "1.0.0",
   "description": "Run your free LinkSushi link in bio page from Claude: add, edit, reorder, hide and delete links, read views, clicks and traffic sources, review your page and write a bio that gets clicks.",
   "author": {
@@ -20,5 +21,8 @@
     "mcp"
   ],
   "privacyPolicyUrl": "https://linksushi.com/privacy-policy/",
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "supportUrl": "https://linksushi.com/help/",
+  "documentationUrl": "https://linksushi.com/help/connect-claude-mcp/",
+  "termsOfServiceUrl": "https://linksushi.com/terms/"
 }
