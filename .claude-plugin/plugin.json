@@ -22,7 +22,7 @@
   ],
   "privacyPolicyUrl": "https://linksushi.com/privacy-policy/",
   "icon": ".claude-plugin/icon.png",
-  "supportUrl": "https://linksushi.com/help/",
+  "supportUrl": "mailto:hi@linksushi.com",
   "documentationUrl": "https://linksushi.com/help/connect-claude-mcp/",
   "termsOfServiceUrl": "https://linksushi.com/terms/"
 }
