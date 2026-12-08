@@ -10,5 +10,15 @@
   "homepage": "https://linksushi.com/mcp/",
   "repository": "https://github.com/linksushi/claude-plugin",
   "license": "MIT",
-  "keywords": ["link-in-bio", "linksushi", "creators", "instagram", "tiktok", "analytics", "mcp"]
+  "keywords": [
+    "link-in-bio",
+    "linksushi",
+    "creators",
+    "instagram",
+    "tiktok",
+    "analytics",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://linksushi.com/privacy-policy/",
+  "icon": ".claude-plugin/icon.png"
 }
