@@ -1,6 +1,6 @@
 ---
 name: page-review
-description: Review a LinkSushi link in bio page and suggest changes that get more clicks. Use when the user asks to "review my LinkSushi page", "improve my link in bio", "which links should I remove", "why aren't people clicking", or wants their page reordered or tidied up.
+description: "Review a LinkSushi link in bio page and suggest changes that get more clicks. Use when the user asks to \"review my LinkSushi page\", \"improve my link in bio\", \"which links should I remove\", \"why aren't people clicking\", or wants their page reordered or tidied up."
 ---
 
 # Review a LinkSushi page

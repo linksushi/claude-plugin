@@ -1,6 +1,6 @@
 ---
 name: bio-writer
-description: Write a short bio and clear link button names for a LinkSushi page or any social profile. Use when the user asks to "write my bio", "fix my link in bio", "what should my buttons say", "rewrite my Instagram bio", or is setting up a new LinkSushi page.
+description: "Write a short bio and clear link button names for a LinkSushi page or any social profile. Use when the user asks to \"write my bio\", \"fix my link in bio\", \"what should my buttons say\", \"rewrite my Instagram bio\", or is setting up a new LinkSushi page."
 ---
 
 # Write a bio that gets clicks
