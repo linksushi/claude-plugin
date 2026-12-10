@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 (2026-12-11)
+
+- The report command reads as plain instructions, without declared arguments.
+
 ## 1.0.1 (2026-12-11)
 
 - Lists every tool the LinkSushi connector offers: pages, links, templates, Linktree import and QR codes.

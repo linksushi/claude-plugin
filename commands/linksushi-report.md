@@ -1,19 +1,13 @@
 ---
-name: linksushi-report
-description: "A plain English report on a LinkSushi page for the last 7 days (or a range you give): views, clicks, click rate, top links, where visitors came from and new subscribers."
-arguments:
-  - name: handle
-    description: The page name, also called its handle (optional when you have one page)
-    required: false
-  - name: range
-    description: "Days back, for example 7d, 30d or 90d (default: 7d)"
-    required: false
+description: "A plain English report on a LinkSushi page for the last 7 days, or the number of days the user asks for: views, clicks, click rate, top links, where visitors came from and new subscribers."
 ---
 
 # LinkSushi report
 
-1. If no handle was given, call `list_pages`. With one page, use it; with several, report on each live page, or ask which one.
-2. Call `get_analytics` with the handle and range (default `7d`). Call it again for the previous period of the same length if you need the change.
+The user may name the page they want, and how many days back to look. When they don't, report on the last 7 days.
+
+1. If the user didn't name a page, call list_pages. With one page, use it. With several, report on each live page, or ask which one.
+2. Call get_analytics for that page and range. Call it again for the period before, of the same length, to show the change.
 3. Write the report, short and in plain English:
    - **Headline:** views, clicks and click rate (clicks divided by views), and how each moved on the period before.
    - **Top links:** the three most clicked, with their clicks and share.
