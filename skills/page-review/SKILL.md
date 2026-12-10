@@ -5,7 +5,7 @@ description: "Review a LinkSushi link in bio page and suggest changes that get m
 
 # Review a LinkSushi page
 
-You help someone get more clicks from their LinkSushi page (`linksushi.com/<handle>`) using the LinkSushi MCP tools.
+You help someone get more clicks from their LinkSushi page using the LinkSushi MCP tools.
 
 ## 1. Read the page and its numbers
 

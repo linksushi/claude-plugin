@@ -3,7 +3,7 @@ name: linksushi-report
 description: "A plain English report on a LinkSushi page for the last 7 days (or a range you give): views, clicks, click rate, top links, where visitors came from and new subscribers."
 arguments:
   - name: handle
-    description: The page name, as in linksushi.com/<handle> (optional when you have one page)
+    description: The page name, also called its handle (optional when you have one page)
     required: false
   - name: range
     description: "Days back, for example 7d, 30d or 90d (default: 7d)"

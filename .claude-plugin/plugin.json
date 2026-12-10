@@ -1,8 +1,8 @@
 {
   "name": "linksushi",
   "displayName": "LinkSushi",
-  "version": "1.0.0",
-  "description": "Run your free LinkSushi link in bio page from Claude: add, edit, reorder, hide and delete links, read views, clicks and traffic sources, review your page and write a bio that gets clicks.",
+  "version": "1.0.1",
+  "description": "Run your free LinkSushi link in bio page from Claude: add, edit, reorder, hide and delete links, change your page, make QR codes, read views, clicks, scans and traffic sources, review your page and write a bio that gets clicks.",
   "author": {
     "name": "LinkSushi",
     "email": "hi@linksushi.com",
